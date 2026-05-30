@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amatérský Turnaj - OVACHAMP</title>
+    <style>
+        /* Moderní herní design */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1a1105;
+            color: #f0e6d2;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=1200') no-repeat center center/cover;
+            padding: 100px 20px;
+            text-align: center;
+            border-bottom: 4px solid #d4af37;
+        }
+
+        h1 {
+            color: #d4af37;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px #000;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: #fff;
+            text-shadow: 1px 1px 3px #000;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .section {
+            background-color: #2c1d0c;
+            border: 1px solid #4a3319;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        /* OPRAVA: Přidán chybějící styl pro varovnou sekci Pod čarou */
+        .section-warning {
+            background-color: #1f1205;
+            border: 1px dashed #cc4400;
+        }
+
+        .section-warning h2 {
+            color: #cc4400;
+            border-bottom-color: #5a2200;
+        }
+
+        h2 {
+            color: #d4af37;
+            border-bottom: 2px solid #4a3319;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* Styl pro herní kategorie */
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .cat-box {
+            background-color: #3d2913;
+            border: 2px solid #d4af37;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            border-radius: 4px;
+            font-size: 1.2rem;
+        }
+
+        /* OPRAVA: Přidány chybějící styly pro zarovnání civilizací do mřížky */
+        .civ-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .civ-box {
+            background-color: #3d2913;
+            border: 2px solid #d4af37;
+            padding: 12px 18px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .civ-box:hover {
+            transform: translateY(-2px);
+            border-color: #fff;
+            cursor: default;
+        }
+
+        .civ-flag {
+            font-size: 1.6rem;
+            margin-right: 14px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        /* Styl pro seznam termínů */
+        .info-list {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .info-list li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+        }
+
+        .info-list li::before {
+            content: "⚔️";
+            position: absolute;
+            left: 0;
+            top: 2px;
+        }
+
+        /* Ikona pro varovný seznam */
+        .warning-list li::before {
+            content: "⚠️";
+        }
+
+        .highlight {
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        .highlight-alert {
+            color: #ff6622;
+            font-weight: bold;
+        }
+
+        /* Tlačítko na registraci */
+        .btn-register {
+            display: inline-block;
+            background-color: #d4af37;
+            color: #1a1105;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .btn-register:hover {
+            background-color: #fff;
+            color: #1a1105;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Amatérský Turnaj OVACHAMP v Age of Empires IV</h1>
+        <div class="subtitle">Oficiální kvalifikace do Wololo session!</div>
+    </header>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>O turnaji</h2>
+            <p>Vítejte na registraci do jedinečného amatérského turnaje ve hře <strong>Age of Empires IV</strong>. Tohle je tvoje šance ukázat své strategické schopnosti, ovládnout bojiště a probojovat se skrze kvalifikaci přímo do hlavní, prestižní soutěže <strong>Wololo</strong> na rok 2027/2028 (termín bude upřesněn společností Redbull Wololo)!</p>
+            <p>Turnaj je otevřen pro všechny amatérské hráče a týmy. Nezáleží na tom, jestli jsi ostřílený veterán nebo nadšený nováček – šanci vyhrát má každý.</p>
+        </div>
+
+        <div class="section">
+            <h2>Podporované kategorie</h2>
+            <p>Zápasy budou probíhat v obou hrách nezávisle na sobě, a to v následujících formátech:</p>
+            <div class="categories">
+                <div class="cat-box">1v1 <br><span style="font-size: 0.8rem; color: #aaa;">Duel</span></div>
+                <div class="cat-box">2v2 <br><span style="font-size: 0.8rem; color: #aaa;">Týmy</span></div>
+                <div class="cat-box">3v3 <br><span style="font-size: 0.8rem; color: #aaa;">Týmy</span></div>
+                <div class="cat-box">4v4 <br><span style="font-size: 0.8rem; color: #aaa;">Týmy</span></div>
+            </div>
+        </div>
+      
+        <div class="section">
+            <h2>Povolené civilizace (AoE IV)</h2>
+            <p>Hráči si mohou pro své zápasy vybrat ze všech civilizací:</p>
+            <div class="civ-grid">
+                <div class="civ-box"><span class="civ-flag">🟢</span> Abbasid</div>
+                <div class="civ-box"><span class="civ-flag">🟡</span> Ayyubids</div>
+                <div class="civ-box"><span class="civ-flag">🏛️</span> Byzantines</div>
+                <div class="civ-box"><span class="civ-flag">🇨🇳</span> Chinese</div>
+                <div class="civ-box"><span class="civ-flag">🇮🇳</span> Delhi Sultanate</div>
+                <div class="civ-box"><span class="civ-flag">🏴</span> English</div>
+                <div class="civ-box"><span class="civ-flag">🇫🇷</span> French</div>
+                <div class="civ-box"><span class="civ-flag">🐎</span> Golden Horde</div>
+                <div class="civ-box"><span class="civ-flag">🌹</span> House of Lancaster</div>
+                <div class="civ-box"><span class="civ-flag">🦅</span> Holy Roman Empire</div>
+                <div class="civ-box"><span class="civ-flag">🇯🇵</span> Japanese</div>
+                <div class="civ-box"><span class="civ-flag">🛡️</span> Jeanne d´Arc</div>
+                <div class="civ-box"><span class="civ-flag">🐉</span> Jin Dynasty</div>
+                <div class="civ-box"><span class="civ-flag">✝️</span> Knights Templar</div>
+                <div class="civ-box"><span class="civ-flag">👑</span> Macedonian Dynasty</div>
+                <div class="civ-box"><span class="civ-flag">🇲🇱</span> Malians</div>
+                <div class="civ-box"><span class="civ-flag">🇲🇳</span> Mongols</div>
+                <div class="civ-box"><span class="civ-flag">🔥</span> Order of the Dragon</div>
+                <div class="civ-box"><span class="civ-flag">🇹🇷</span> Ottomans</div>
+                <div class="civ-box"><span class="civ-flag">🇷🇺</span> Rus</div>
+                <div class="civ-box"><span class="civ-flag">🏯</span> Sengoku Daimyo</div>
+                <div class="civ-box"><span class="civ-flag">🕌</span> Tughlaq Dynasty</div>
+                <div class="civ-box"><span class="civ-flag">📜</span> Zhu Xi´s Legacy</div>
+            </div>
+            <p style="margin-top: 20px;">Po vybrání civilizace nelze tuto civilizaci použít opakovaně pro další zápasy.</p>
+        </div>
+
+        <div class="section">
+            <h2>Důležité termíny a informace</h2>
+            <ul class="info-list">
+                <li><span class="highlight">Ukončení přihlášek:</span> Registrace budou uzavřeny <span class="highlight">21. 6. 2026</span>.</li>
+                <li><span class="highlight">Harmonogram:</span> Časový harmonogram pro tebe a tvůj tým bude upřesněn <span class="highlight">28. 6. 2026</span>.</li>
+                <li><span class="highlight">Termín zápasů:</span> Samotný turnaj se odehraje o víkendu <span class="highlight">4.–5. 7. 2026</span>.</li>
+                <li><span class="highlight">Po odeslání formuláře:</span> Úspěšná registrace ti bude potvrzena e-mailem. V něm najdeš další instrukce včetně podkladů k platbě registračního poplatku, který činí <span class="highlight">100 Kč</span>.</li>
+            </ul>
+        </div>
+      
+        <div class="section section-warning">
+            <h2>Pod čarou: Důležité organizační detaily</h2>
+            <ul class="info-list warning-list">
+                <li>Časový harmonogram bude upřesněn <span class="highlight">28. 6. 2026</span> po celkovém ukončení registrací všech účastníků a bude generován <span class="highlight">automaticky systémem</span>.</li>
+                <li>Turnaj začíná v sobotu <span class="highlight">4. 7. 2026 přesně v 6:00 ráno (6 AM)</span>.</li>
+                <li>Ukončení turnaje závisí na celkovém počtu účastníků, nejpozději však v neděli <span class="highlight">5. 7. 2026 ve 22:00 (22 PM)</span>.</li>
+                <li><span class="highlight-alert">Pozor:</span> Turnaj běží <span class="highlight-alert">nepřetržitě i přes noc!</span> Podle systému je možné, že budeš hrát čistě denní zápasy, mix (ve dne i v noci), nebo třeba jen noční zápasy. Mysli na to ještě před svou registrací.</li>
+                <li>Celkový počet zápasů pro jednoho účastníka/tým je <span class="highlight">zastropován na 5</span>. Minimálně však absolvuješ <span class="highlight">3 zápasy</span>.</li>
+                <li>Kompletní a upřesňující informace obdržíš na svůj e-mail týden před samotným vypuknutím turnaje.</li>
+                <li>Turnaj probíhá online. Pokud nemáš stabilní připojení k internetu a během zápasu dojde k odpojení, je tvůj zápas vyhodnocen jako L (loss / prohra).</li>
+                <li>Podporována je verze Steam, Microsoft Store, Standard Edition (CD).</li>
+                <li>Nutností je být připojen v našem <span class="highlight">Ovanchamp Discord channel</span> během zápasu (vždy 15 minut před zápasem a 10 minut po zápasu).</li>
+            </ul>
+        </div>
+
+        <div class="section" style="text-align: center;">
+            <h2>Zaregistruj svůj tým ještě dnes!</h2>
+            <p>Kapacita slotů je omezená. Přihlas se sám za sebe nebo sestav tým se svými přáteli a vybojuj si slávu.</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfIJBWy3ifCqsbj6S38SNzOeow_MFelz9R45g0m7f0XIwChrA/viewform?usp=publish-editor" target="_blank" class="btn-register">Závazná registrace zde</a>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; Turnaj OVACHAMP. Stránka není oficiálním produktem Xbox Game Studios.
+    </footer>
+
+</body>
+</html>
